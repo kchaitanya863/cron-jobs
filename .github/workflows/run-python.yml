@@ -25,5 +25,5 @@ jobs:
 
       - name: Run script
         env:
-          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL_DOL_PERM_PROCESSING_TIMES }}
         run: python dol-perm.py
