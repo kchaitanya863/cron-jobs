@@ -1,4 +1,4 @@
-name: Run Python Script
+name: DOL PERM Processing Times Slack Notification
 
 on:
   schedule:
